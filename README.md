@@ -2,7 +2,7 @@
 
 Final-year software engineering student at **EMSI Casablanca**, focused on **backend development with Java and Spring Boot**.
 
-I build microservices and REST APIs, and I'm looking for a **6-month PFE (final-year internship) starting March 2027**, ideally on a Java backend team.
+I build microservices and REST APIs, and I'm looking for a **5-month PFE (final-year internship) starting February 2027**, ideally on a Java backend team.
 
 ## What I work with
 
