@@ -15,9 +15,9 @@ I build microservices and REST APIs, and I'm looking for a **6-month PFE (final-
 ## Projects
 
 - [**credi-go**](https://github.com/Omarbakhou/credi-go): consumer-credit platform built as Spring Boot microservices, with service discovery, an API gateway, centralised configuration, and event-driven messaging with RabbitMQ and Kafka.
+- [**PharmaManager_Globale**](https://github.com/Omarbakhou/PharmaManager_Globale): full-stack pharmacy management system with an ASP.NET Core API, a React Native app, MongoDB and Neo4j, containerised with Docker Compose.
 - [**Pocket_interviewer**](https://github.com/Omarbakhou/Pocket_interviewer): Android interview-coaching app in Kotlin and Jetpack Compose, with a Node.js backend and AI answer evaluation.
-- [**PharmaManager_Globale**](https://github.com/Omarbakhou/PharmaManager_Globale): multi-service pharmacy management system.
-- [**taskflownext.js**](https://github.com/Omarbakhou/taskflownext.js): task management web app built with Next.js and TypeScript.
+- [**M-K**](https://github.com/Omarbakhou/M-K): clothing-shop management system built with Django, documented with UML diagrams.
 
 ## Experience
 
